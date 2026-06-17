@@ -1,0 +1,24 @@
+# dependencies & build
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# data & secrets
+data/
+*.vault-key
+.env
+.env.local
+
+# os / editor / test artifacts
+*.log
+.DS_Store
+.vs/
+.vscode/
+.playwright-mcp/
+*_*.png
+*_*.jpeg
+pv-*.png
+page-*.png
+console-*.log
